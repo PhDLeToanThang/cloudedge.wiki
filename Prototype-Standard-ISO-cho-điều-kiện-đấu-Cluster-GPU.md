@@ -9,6 +9,7 @@ graph TD;
     E --> F[Network CNA 25Gbps];
     E --> J[Không cấu hình Cl-GPU nếu NIC với Internal Swwitch Port 1 - 10 Gbps]
     F --> G[Cluster GPU giữa 2 Host Workstation]
+
 ```
 
 Check kiểm tra xung nhịp CPU và GPU > 31% 
