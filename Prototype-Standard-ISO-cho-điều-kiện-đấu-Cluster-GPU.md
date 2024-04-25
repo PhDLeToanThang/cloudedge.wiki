@@ -9,3 +9,8 @@ graph TD;
     E --> F[Network CNA 25Gbps];
     E --> J[Không cấu hình Cl-GPU nếu NIC với Internal Swwitch Port 1 - 10 Gbps]
     F --> G[Cluster GPU giữa 2 Host Workstation]
+```
+
+Check kiểm tra xung nhịp CPU và GPU > 31% 
+
+[https://pc-builds.com/bottleneck-calculator/result/0wT0XF/1/general-tasks/1920x1080/rkstation]rkstation]](https://pc-builds.com/bottleneck-calculator/result/0wT0XF/1/general-tasks/1920x1080/rkstation%5Drkstation%5D)]
